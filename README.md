@@ -105,7 +105,7 @@ Android тоже сверяет подпись: обновление, подпи
 
 ## Правовая информация
 
-[Пользовательское соглашение](https://github.com/Greenly/legal/terms.html) · [Политика конфиденциальности](https://github.com/Greenly/legal/privacy.html) · [Лицензия](LICENSE) · [История изменений](CHANGELOG.md)
+[Пользовательское соглашение](https://monxdel.github.io/Greenly/legal/terms.html) · [Политика конфиденциальности](https://monxdel.github.io/Greenly/legal/privacy.html) · [Лицензия](LICENSE) · [История изменений](CHANGELOG.md)
 
 Greenly — закрытое программное обеспечение. В этом репозитории опубликованы релизы, документация и трекер обращений; исходный код не публикуется.
 
