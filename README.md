@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/EXTERNALLY/Greenly/releases/latest"><img alt="Последний релиз" src="https://img.shields.io/github/v/release/EXTERNALLY/Greenly?include_prereleases&label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&color=2f6fe8&style=flat-square"></a>
+  <a href="https://github.com/monxdel/Greenly/releases/latest"><img alt="Последний релиз" src="https://img.shields.io/github/v/release/monxdel/Greenly?include_prereleases&label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&color=2f6fe8&style=flat-square"></a>
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-2f6fe8?style=flat-square&logo=android&logoColor=white">
-  <a href="https://github.com/EXTERNALLY/Greenly/releases"><img alt="Загрузки" src="https://img.shields.io/github/downloads/EXTERNALLY/Greenly/total?label=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&color=2f6fe8&style=flat-square"></a>
+  <a href="https://github.com/monxdel/Greenly/releases"><img alt="Загрузки" src="https://img.shields.io/github/downloads/monxdel/Greenly/total?label=%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8&color=2f6fe8&style=flat-square"></a>
   <img alt="Статус: бета" src="https://img.shields.io/badge/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%B1%D0%B5%D1%82%D0%B0-f0a020?style=flat-square">
 </p>
 
@@ -16,7 +16,7 @@
 Greenly — приложение для голосовых звонков друзьям. Голос шифруется прямо на телефонах и идёт напрямую от собеседника к собеседнику, поэтому сервер его не слышит. Работает по Wi-Fi и через мобильный интернет. Рекламы, трекеров и платных функций нет.
 
 <p align="center">
-  <a href="https://github.com/EXTERNALLY/Greenly/releases/latest/download/Greenly.apk"><img alt="Скачать APK" src=".github/assets/download-ru.png" height="64"></a>
+  <a href="https://github.com/monxdel/Greenly/releases/latest/download/Greenly.apk"><img alt="Скачать APK" src=".github/assets/download-ru.png" height="64"></a>
 </p>
 
 <table>
@@ -61,7 +61,7 @@ Greenly — приложение для голосовых звонков дру
 
 ## Установка
 
-1. Скачайте [`Greenly.apk`](https://github.com/EXTERNALLY/Greenly/releases/latest/download/Greenly.apk) со страницы [последнего релиза](https://github.com/EXTERNALLY/Greenly/releases/latest).
+1. Скачайте [`Greenly.apk`](https://github.com/monxdel/Greenly/releases/latest/download/Greenly.apk) со страницы [последнего релиза](https://github.com/monxdel/Greenly/releases/latest).
 2. Откройте файл на телефоне. Если Android попросит, разрешите установку из этого источника.
 3. Войдите по коду из письма и придумайте ник.
 
@@ -95,17 +95,17 @@ Android тоже сверяет подпись: обновление, подпи
 
 ## Конфиденциальность
 
-На сервере хранятся только данные аккаунта: профиль, друзья и уведомления. Содержимое разговоров не записывается, история звонков не ведётся. Подробнее — в [Политике конфиденциальности](https://externally.github.io/Greenly/legal/privacy.html).
+На сервере хранятся только данные аккаунта: профиль, друзья и уведомления. Содержимое разговоров не записывается, история звонков не ведётся. Подробнее — в [Политике конфиденциальности](https://monxdel.github.io/Greenly/legal/privacy.html).
 
 ## Поддержка
 
-- **Ошибки и предложения** — через [Issues](https://github.com/EXTERNALLY/Greenly/issues/new/choose), по готовому шаблону.
+- **Ошибки и предложения** — через [Issues](https://github.com/monxdel/Greenly/issues/new/choose), по готовому шаблону.
 - **Вопросы по аккаунту и восстановление доступа** — на [GreenlySupport@gmail.com](mailto:GreenlySupport@gmail.com) с почты, к которой привязан аккаунт.
 - **Уязвимости** — только по почте, не в открытых Issues. Порядок описан в [SECURITY.md](SECURITY.md).
 
 ## Правовая информация
 
-[Пользовательское соглашение](https://externally.github.io/Greenly/legal/terms.html) · [Политика конфиденциальности](https://externally.github.io/Greenly/legal/privacy.html) · [Лицензия](LICENSE) · [История изменений](CHANGELOG.md)
+[Пользовательское соглашение](https://monxdel.github.io/Greenly/legal/terms.html) · [Политика конфиденциальности](https://moxdel.github.io/Greenly/legal/privacy.html) · [Лицензия](LICENSE) · [История изменений](CHANGELOG.md)
 
 Greenly — закрытое программное обеспечение. В этом репозитории опубликованы релизы, документация и трекер обращений; исходный код не публикуется.
 
