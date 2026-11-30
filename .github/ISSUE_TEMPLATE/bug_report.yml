@@ -1,0 +1,70 @@
+name: Сообщить об ошибке
+description: Что-то работает не так, как должно
+title: "[Ошибка] "
+labels: ["ошибка"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что помогаете сделать Greenly лучше. Не указывайте почту, пароли, коды из писем и другие личные данные: Issues видят все.
+        Если это уязвимость, не пишите о ней здесь. Порядок описан в [SECURITY.md](https://github.com/EXTERNALLY/Greenly/blob/main/SECURITY.md).
+  - type: textarea
+    id: what
+    attributes:
+      label: Что произошло
+      description: Коротко опишите ошибку.
+      placeholder: При звонке через мобильный интернет пропадает звук через 30 секунд.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить
+      placeholder: |
+        1. Откройте «Друзья»
+        2. Позвоните другу
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что должно было произойти
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия и сборка
+      description: Указаны в «Настройки» → «О приложении».
+      placeholder: 1.0.0-beta, сборка 15
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Телефон и версия Android
+      placeholder: Samsung Galaxy A54, Android 14
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Подключение
+      options:
+        - Wi-Fi
+        - Мобильный интернет
+        - Не важно / и так и так
+  - type: dropdown
+    id: often
+    attributes:
+      label: Как часто
+      options:
+        - Каждый раз
+        - Иногда
+        - Один раз
+  - type: textarea
+    id: media
+    attributes:
+      label: Снимки экрана или видео
+      description: Перетащите файлы сюда. Перед этим скройте на них почту и личные данные.

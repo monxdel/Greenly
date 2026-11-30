@@ -1,0 +1,22 @@
+name: Предложить идею
+description: Новая функция или улучшение
+title: "[Идея] "
+labels: ["идея"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу это решит
+      description: Расскажите, чего не хватает и в какой ситуации.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Как это могло бы работать
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Как вы обходитесь сейчас

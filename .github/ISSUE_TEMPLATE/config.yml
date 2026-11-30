@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Помощь с аккаунтом и восстановление доступа
+    url: mailto:GreenlySupport@gmail.com
+    about: Напишите с почты, к которой привязан аккаунт, и укажите свой ник.
+  - name: Сообщить об уязвимости
+    url: https://github.com/EXTERNALLY/Greenly/blob/main/SECURITY.md
+    about: Об уязвимостях сообщайте по почте, не в открытых Issues.
